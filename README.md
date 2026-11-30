@@ -26,6 +26,10 @@ Practice removing personal details from prompts, reviewing privacy controls, and
 
 Adapt practical prompt examples with clear goals, useful context, limits, and ways to check the results.
 
+**[Build a Personal Learning Plan](https://sc137.github.io/ecim502_interactives/build-a-personal-learning-plan/)**
+
+Choose something new to learn, set a goal and a practice schedule, and build a prompt for an AI tutor that can guide you through your first lesson.
+
 **[Backup Your Data Interactive](https://sc137.github.io/ecim502_interactives/backup-your-data/)**
 
 Explore the 3-2-1 backup rule, test recovery scenarios, and review backup options for Windows and Mac.

@@ -1,0 +1,30 @@
+{
+  "head_title": "Build a Personal Learning Plan",
+  "title": "Build a Personal Learning Plan",
+  "description": "Choose something new to learn and build a personalized prompt for an AI tutor. Review, copy, or download your prompt.",
+  "updated": "11/30/26",
+  "settings": {
+    "preferences": {
+      "font": "personal_learning_plan_font_scale",
+      "theme": "personal_learning_plan_theme"
+    }
+  },
+  "stylesheets": [
+    "../shared/learning.css",
+    "style.css",
+    "../shared/mobile-accessibility.css"
+  ],
+  "navigation": {
+    "percent": true,
+    "tabs": [
+      { "id": "tab-topic", "panel": "panel-topic", "label": "1. Topic", "badge_id": "check-tab-topic" },
+      { "id": "tab-experience", "panel": "panel-experience", "label": "2. Starting Point", "badge_id": "check-tab-experience" },
+      { "id": "tab-goals", "panel": "panel-goals", "label": "3. Goal & Pace", "badge_id": "check-tab-goals" },
+      { "id": "tab-coaching", "panel": "panel-coaching", "label": "4. Coaching Style", "badge_id": "check-tab-coaching" },
+      { "id": "tab-review", "panel": "panel-review", "label": "5. Review & Use", "badge_id": "check-tab-review" }
+    ],
+    "claim": "<button type=\"button\" class=\"btn-claim-certificate\" id=\"btn-claim-cert\" hidden>Claim Certificate</button>",
+    "reset": "<button type=\"button\" class=\"btn-reset-progress\" id=\"reset-progress\">Reset Exploration</button>"
+  },
+  "sources": "<p>AI was used in the creation of this tool.</p>"
+}
